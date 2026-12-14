@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10243a">
+<title>خبير صيانة القطارات الجزائرية</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eef2f6;color:#17283b;font-family:Arial,sans-serif}
+header{background:#10243a;color:white;padding:25px 18px;border-radius:0 0 22px 22px}
+header h1{font-size:23px;margin:8px 0}
+header p{color:#cbd8e5;font-size:14px}
+main{padding:16px;max-width:650px;margin:auto}
+.search{width:100%;padding:14px;border:1px solid #ccd5df;border-radius:12px;font-size:16px;margin-bottom:15px}
+.card{background:white;padding:18px;margin:12px 0;border-radius:15px;box-shadow:0 3px 12px #17283b12}
+.card h2{font-size:18px;margin:0 0 9px;color:#1262a3}
+.card p{line-height:1.8;font-size:14px}
+button{border:0;background:#1262a3;color:white;padding:12px;border-radius:10px;font-size:15px;cursor:pointer}
+nav{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:15px 0}
+nav button{background:#fff;color:#17324c;border:1px solid #d8e0e8}
+nav button.active{background:#1262a3;color:white}
+.section{display:none}
+.section.active{display:block}
+footer{text-align:center;padding:25px;color:#64748b;font-size:12px}
+.notice{background:#fff4dc;border-right:4px solid #e7a329;padding:12px;border-radius:8px;line-height:1.8;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<div>🚆 دليل التكوين والصيانة</div>
+<h1>خبير صيانة القطارات الجزائرية</h1>
+<p>تعلم الكهرباء والتشخيص والصيانة خطوة بخطوة</p>
+</header>
+
+<main>
+<input class="search" id="search" placeholder="🔍 ابحث عن درس أو موضوع..." oninput="searchCards()">
+
+<nav>
+<button class="active" onclick="show('home',this)">الرئيسية</button>
+<button onclick="show('electric',this)">الكهرباء</button>
+<button onclick="show('trains',this)">أنواع القطارات</button>
+<button onclick="show('faults',this)">الأعطال</button>
+<button onclick="show('tools',this)">أدوات الصيانة</button>
+<button onclick="show('safety',this)">السلامة</button>
+</nav>
+
+<div id="home" class="section active">
+<div class="card">
+<h2>👋 مرحباً بك</h2>
+<p>هذا التطبيق مخصص لمساعدتك على تعلم صيانة القطارات، ابتداءً من المبادئ الكهربائية وصولاً إلى فهم المخططات وتشخيص الأعطال.</p>
+</div>
+<div class="card">
+<h2>📚 مسارك التعليمي</h2>
+<p>1. أساسيات الكهرباء.</p>
+<p>2. قراءة المخططات الكهربائية.</p>
+<p>3. فهم أجهزة الحماية والتحكم.</p>
+<p>4. التعرف على أنظمة القطارات.</p>
+<p>5. منهجية تشخيص الأعطال.</p>
+</div>
+<div class="notice">ابدأ بالتعلم النظري، ولا تنفذ أي تدخل على قطار حقيقي إلا بعد فصل مصادر الطاقة والتحقق من انعدام الجهد ووفق إجراءات المؤسسة وتحت إشراف مؤهل.</div>
+</div>
+
+<div id="electric" class="section">
+<div class="card">
+<h2>⚡ ما هي الكهرباء؟</h2>
+<p>الكهرباء هي حركة الشحنات الكهربائية. لفهم الدوائر نبدأ بثلاثة مفاهيم أساسية:</p>
+<p><b>الجهد (Voltage):</b> يقاس بالفولت V.</p>
+<p><b>التيار (Current):</b> يقاس بالأمبير A.</p>
+<p><b>المقاومة (Resistance):</b> تقاس بالأوم Ω.</p>
+</div>
+<div class="card">
+<h2>قانون أوم</h2>
+<p>الجهد = المقاومة × التيار</p>
+<p>V = R × I</p>
+<p>مثال: مقاومة 10 أوم يمر فيها تيار 2 أمبير، يكون الجهد 20 فولت.</p>
+</div>
+<div class="card">
+<h2>🔌 مكونات الدائرة الكهربائية</h2>
+<p>مصدر التغذية، الأسلاك، المصهر، القاطع، المرحل، الحمل الكهربائي، وأجهزة القياس.</p>
+</div>
+</div>
+
+<div id="trains" class="section">
+<div class="card">
+<h2>🚆 القطارات DH</h2>
+<p>قسم مخصص لدراسة البنية الكهربائية والميكانيكية والمخططات وأعطال هذا الطراز. ستضاف التفاصيل وفق الوثائق الفنية المعتمدة.</p>
+</div>
+<div class="card">
+<h2>🚆 القطارات DJ</h2>
+<p>قسم خاص بالمخططات ومكونات التحكم والتغذية والتشخيص، بعد التحقق من وثائق الطراز.</p>
+</div>
+<div class="card">
+<h2>🚆 القطارات DM</h2>
+<p>قسم خاص بالتكوين الكهربائي والميكانيكي والصيانة الدورية والتشخيص وفق دليل الصانع.</p>
+</div>
+</div>
+
+<div id="faults" class="section">
+<div class="card">
+<h2>🔧 منهجية تشخيص الأعطال</h2>
+<p>1. تسجيل العَرَض أو رسالة الخطأ.</p>
+<p>2. تحديد النظام المعني.</p>
+<p>3. الرجوع إلى المخطط ودليل الصيانة.</p>
+<p>4. مراجعة سجل الأعطال.</p>
+<p>5. تحديد السبب بعد الفحص المسموح به.</p>
+<p>6. توثيق النتيجة والإصلاح.</p>
+</div>
+<div class="card">
+<h2>سجل الأعطال</h2>
+<p>سيتم إضافة قاعدة بيانات للأعطال مع الأسباب المحتملة والحلول المعتمدة لكل طراز.</p>
+</div>
+</div>
+
+<div id="tools" class="section">
+<div class="card">
+<h2>🧰 أدوات الصيانة</h2>
+<p>• جهاز قياس متعدد Multimeter.</p>
+<p>• جهاز قياس العزل Megohmmeter.</p>
+<p>• مفكات وأدوات معزولة معتمدة.</p>
+<p>• مخططات كهربائية.</p>
+<p>• معدات الوقاية الشخصية.</p>
+</div>
+</div>
+
+<div id="safety" class="section">
+<div class="card">
+<h2>🛡️ قواعد السلامة</h2>
+<p>• لا تلمس أي دائرة قبل التأكد من عزلها.</p>
+<p>• لا تعتمد على إطفاء القاطع وحده.</p>
+<p>• اتبع إجراءات القفل ووضع بطاقة التحذير.</p>
+<p>• تحقق من انعدام الجهد بأداة معتمدة.</p>
+<p>• لا تعمل على الأنظمة عالية الجهد دون تأهيل وترخيص.</p>
+</div>
+</div>
+</main>
+
+<footer>خبير صيانة القطارات الجزائرية © 2026</footer>
+
+<script>
+function show(id,btn){
+document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+document.getElementById('search').value='';
+}
+function searchCards(){
+let q=document.getElementById('search').value.trim().toLowerCase();
+document.querySelectorAll('.card').forEach(c=>{
+c.style.display=c.innerText.toLowerCase().includes(q)?'':'none';
+});
+}
+</script>
+</body>
+</html>
